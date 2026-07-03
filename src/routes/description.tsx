@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Award, Briefcase, ExternalLink, Github as GhIcon, Layers } from "lucide-react";
 import proj1 from "@/assets/project1.jpg";
-import proj2 from "@/assets/project2.jpg";
+import proj2 from "@/assets/project2.png";
 import proj3 from "@/assets/project3.jpg";
 import { MagneticButton } from "@/components/ui-fx/MagneticButton";
 
