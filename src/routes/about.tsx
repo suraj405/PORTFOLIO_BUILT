@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { Compass, Rocket, Target, Trophy } from "lucide-react";
-import fullbody from "@/assets/fullbody.jpg";
+import profile from "@/assets/profile.png";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -102,7 +102,7 @@ function About() {
             ))}
 
             <div className="float-y relative h-full w-full overflow-hidden rounded-[28px] neon-violet">
-              <img src={fullbody} alt="Suraj R full body" width={520} height={693} loading="lazy" className="h-full w-full object-cover" />
+              <img src={profile} alt="Suraj R portrait" width={520} height={693} loading="lazy" className="h-full w-full object-cover" />
               <div className="pointer-events-none absolute inset-0 overflow-hidden">
                 <div className="scan-line absolute inset-x-0 h-24" style={{ background: "linear-gradient(180deg, transparent, rgba(139,92,246,0.35), transparent)" }} />
               </div>
