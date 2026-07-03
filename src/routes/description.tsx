@@ -78,7 +78,7 @@ const projects = [
     desc: "AI workout coach with real-time pose tracking (MediaPipe), automated repetition counting, and voice feedback (Gemini API).",
     stack: ["React", "TS", "MediaPipe", "Gemini API", "Web Speech"],
     live: "https://suraj405.github.io/NEXUS_COACH/",
-    code: "#",
+    code: "https://github.com/suraj405/NEXUS_COACH",
   },
   {
     title: "Blood Donation Portal",
@@ -86,7 +86,7 @@ const projects = [
     desc: "Responsive platform optimized for blood group search, donor registrations, and active request tracking.",
     stack: ["React.js", "Vite", "HTML5", "CSS3"],
     live: "https://tiny-marigold-66755c.netlify.app/",
-    code: "#",
+    code: "https://github.com/suraj405/BLOOD-REPO",
   },
   {
     title: "Voice of Governance",
@@ -94,7 +94,7 @@ const projects = [
     desc: "Civic grievance platform allowing citizens to file complaints, track issues, and view categories.",
     stack: ["React.js", "Vite", "Tailwind CSS"],
     live: "https://69d8a5497d5e5069500d5ecc--dulcet-sherbet-6d9c13.netlify.app/",
-    code: "#",
+    code: "https://github.com/suraj405/voice-of-governance",
   },
 ];
 

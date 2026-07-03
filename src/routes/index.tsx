@@ -16,7 +16,7 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const roles = ["Software Developer", "Frontend Developer", "React Developer", "Blockchain Developer"];
+const roles = ["Software Developer", "Frontend Developer", "React Developer"];
 
 function Home() {
   return (
@@ -84,7 +84,7 @@ function Home() {
               View Projects <ArrowRight size={16} />
             </MagneticButton>
           </Link>
-          <MagneticButton as="a" href="#" variant="ghost">
+          <MagneticButton as="a" href="https://docs.google.com/document/d/1IVJqA8SA2-P7KdOUVUI5howh5hiKUcEc/export?format=pdf" variant="ghost">
             <Download size={16} /> Resume
           </MagneticButton>
         </div>
