@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { Award, Briefcase, ExternalLink, Github as GhIcon, Layers } from "lucide-react";
 import proj1 from "@/assets/project1.jpg";
 import proj2 from "@/assets/project2.png";
-import proj3 from "@/assets/project3.jpg";
+import proj3 from "@/assets/project3.png";
 import proj4 from "@/assets/project4.png";
 import { MagneticButton } from "@/components/ui-fx/MagneticButton";
 
@@ -77,7 +77,7 @@ const projects = [
     img: proj2,
     desc: "AI workout coach with real-time pose tracking (MediaPipe), automated repetition counting, and voice feedback (Gemini API).",
     stack: ["React", "TS", "MediaPipe", "Gemini API", "Web Speech"],
-    live: "#",
+    live: "https://suraj405.github.io/NEXUS_COACH/",
     code: "#",
   },
   {

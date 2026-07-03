@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { Github, Linkedin, Mail, MapPin, Phone, Send, Globe } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Phone, Send, Globe, Instagram } from "lucide-react";
 import { MagneticButton } from "@/components/ui-fx/MagneticButton";
 
 export const Route = createFileRoute("/contact")({
@@ -82,7 +82,7 @@ function Contact() {
             <ul className="mt-4 space-y-3 text-sm text-slate-300">
               <InfoLine icon={<Mail size={14}/>} label="stephensuraj004774@gmail.com" href="mailto:stephensuraj004774@gmail.com" />
               <InfoLine icon={<Phone size={14}/>} label="+91-8838505775" href="tel:+918838505775" />
-              <InfoLine icon={<Globe size={14}/>} label="github.com/suraj405" href="https://github.com/suraj405" />
+              <InfoLine icon={<Globe size={14}/>} label="github.com/suraj405" href="https://github.com/suraj405?tab=repositories" />
               <InfoLine icon={<MapPin size={14}/>} label="Erode, Tamil Nadu, India · Remote" />
             </ul>
           </motion.div>
@@ -94,8 +94,9 @@ function Contact() {
             <h2 className="font-display text-lg font-semibold text-white">Find me on</h2>
             <div className="mt-4 flex flex-wrap gap-3">
               {[
-                { icon: <Github size={16}/>, label: "GitHub", href: "https://github.com/suraj405" },
-                { icon: <Linkedin size={16}/>, label: "LinkedIn", href: "https://linkedin.com/in/suraj-r-b121332a0/" },
+                { icon: <Github size={16}/>, label: "GitHub", href: "https://github.com/suraj405?tab=repositories" },
+                { icon: <Linkedin size={16}/>, label: "LinkedIn", href: "https://www.linkedin.com/in/suraj-r-b121332a0/" },
+                { icon: <Instagram size={16}/>, label: "Instagram", href: "https://www.instagram.com/stephensuraj_007/" },
                 { icon: <Mail size={16}/>, label: "Email", href: "mailto:stephensuraj004774@gmail.com" },
               ].map((s) => (
                 <a

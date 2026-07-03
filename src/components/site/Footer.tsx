@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUp, Github, Linkedin, Mail, Instagram } from "lucide-react";
 
 export function Footer() {
   return (
@@ -23,8 +23,9 @@ export function Footer() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <a href="https://github.com/suraj405" aria-label="GitHub" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Github size={16} /></a>
-            <a href="https://linkedin.com/in/suraj-r-b121332a0/" aria-label="LinkedIn" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Linkedin size={16} /></a>
+            <a href="https://github.com/suraj405?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Github size={16} /></a>
+            <a href="https://www.linkedin.com/in/suraj-r-b121332a0/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Linkedin size={16} /></a>
+            <a href="https://www.instagram.com/stephensuraj_007/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="glass rounded-full p-2.5 text-white transition hover:neon-pink"><Instagram size={16} /></a>
             <a href="mailto:stephensuraj004774@gmail.com" aria-label="Email" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Mail size={16} /></a>
           </div>
 
