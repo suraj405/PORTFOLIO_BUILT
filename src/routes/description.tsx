@@ -5,6 +5,7 @@ import { Award, Briefcase, ExternalLink, Github as GhIcon, Layers } from "lucide
 import proj1 from "@/assets/project1.jpg";
 import proj2 from "@/assets/project2.png";
 import proj3 from "@/assets/project3.jpg";
+import proj4 from "@/assets/project4.png";
 import { MagneticButton } from "@/components/ui-fx/MagneticButton";
 
 export const Route = createFileRoute("/description")({
@@ -89,7 +90,7 @@ const projects = [
   },
   {
     title: "Voice of Governance",
-    img: proj1,
+    img: proj4,
     desc: "Civic grievance platform allowing citizens to file complaints, track issues, and view categories.",
     stack: ["React.js", "Vite", "Tailwind CSS"],
     live: "#",
