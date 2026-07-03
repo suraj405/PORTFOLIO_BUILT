@@ -10,9 +10,9 @@ import { MagneticButton } from "@/components/ui-fx/MagneticButton";
 export const Route = createFileRoute("/description")({
   head: () => ({
     meta: [
-      { title: "Skills, Experience & Projects — Ananthan" },
-      { name: "description", content: "Skills, professional experience and selected projects by Ananthan — React developer and creative engineer." },
-      { property: "og:title", content: "Skills, Experience & Projects — Ananthan" },
+      { title: "Skills, Experience & Projects — Suraj R" },
+      { name: "description", content: "Skills, professional experience and selected projects by Suraj R — Full-Stack React and Blockchain Developer." },
+      { property: "og:title", content: "Skills, Experience & Projects — Suraj R" },
       { property: "og:description", content: "Explore the tech stack, timeline, and shipped work." },
     ],
   }),
@@ -20,77 +20,78 @@ export const Route = createFileRoute("/description")({
 });
 
 const skills = [
-  { name: "React", level: 95 },
-  { name: "TypeScript", level: 90 },
-  { name: "JavaScript", level: 95 },
-  { name: "Next.js", level: 85 },
-  { name: "Tailwind CSS", level: 95 },
+  { name: "React.js", level: 95 },
   { name: "Vite", level: 90 },
-  { name: "HTML", level: 98 },
-  { name: "CSS", level: 95 },
-  { name: "Java", level: 80 },
-  { name: "Spring Boot", level: 75 },
-  { name: "MySQL", level: 78 },
+  { name: "HTML5 / CSS3", level: 95 },
+  { name: "TypeScript", level: 85 },
+  { name: "JavaScript", level: 90 },
+  { name: "Core Java", level: 85 },
+  { name: "Python", level: 80 },
+  { name: "C", level: 75 },
+  { name: "Node.js", level: 85 },
+  { name: "PHP", level: 80 },
+  { name: "Solidity", level: 80 },
+  { name: "Hardhat", level: 75 },
+  { name: "ethers.js", level: 80 },
+  { name: "MySQL", level: 85 },
   { name: "Git / GitHub", level: 90 },
-  { name: "Bootstrap", level: 85 },
   { name: "VS Code", level: 98 },
   { name: "Hostinger", level: 80 },
 ];
 
 const experience = [
   {
-    company: "Nova Labs",
-    role: "Frontend Developer",
-    duration: "2024 — Present",
+    company: "Asture",
+    role: "Web Developer Intern",
+    duration: "Jun 2026 – Jul 2026",
     points: [
-      "Built AI-powered dashboards with React, TypeScript & Tailwind.",
-      "Owned motion & 3D layer using GSAP and Three.js.",
-      "Led migration to Vite + module federation cutting build time 4×.",
+      "Developed a 3D-printed products e-commerce platform using React, HTML, CSS and Hostinger.",
+      "Built a professional portfolio website.",
+      "Collaborated on client web projects and improved responsiveness."
     ],
   },
   {
-    company: "Freelance",
-    role: "Full-Stack Developer",
-    duration: "2023 — 2024",
+    company: "Cresta Core Pvt. Ltd.",
+    role: "Software Developer Intern",
+    duration: "Dec 2025 – Jan 2026",
     points: [
-      "Delivered 12+ production sites for SaaS, agencies and startups.",
-      "Designed reusable component libraries with Shadcn UI.",
-      "Integrated Spring Boot APIs with React frontends.",
-    ],
-  },
-  {
-    company: "TechForge Institute",
-    role: "Software Engineer Intern",
-    duration: "2022 — 2023",
-    points: [
-      "Built internal CRM modules in React + Java Spring Boot.",
-      "Optimized MySQL queries reducing latency by 60%.",
+      "Developed and deployed responsive websites using Hostinger.",
+      "Customized websites and supported testing and deployment.",
+      "Designed marketing creatives."
     ],
   },
 ];
 
 const projects = [
   {
-    title: "Neural OS Dashboard",
+    title: "Blockchain Sentinel",
     img: proj1,
-    desc: "Real-time analytics OS with 3D data visualization, glass UI and AI copilot.",
-    stack: ["React", "TS", "R3F", "GSAP"],
+    desc: "Cyber fraud investigation platform with device fingerprinting, biometrics, and Ethereum smart contract evidence storage.",
+    stack: ["Solidity", "Hardhat", "Node.js", "PHP", "MySQL", "ethers.js"],
     live: "#",
-    code: "#",
+    code: "https://github.com/suraj405/cyber-saga",
   },
   {
-    title: "Aurora Commerce",
+    title: "NEXUS AI Workout Assistant",
     img: proj2,
-    desc: "Headless commerce storefront with cinematic transitions and PDP micro-interactions.",
-    stack: ["Next.js", "Tailwind", "Framer Motion"],
+    desc: "AI workout coach with real-time pose tracking (MediaPipe), automated repetition counting, and voice feedback (Gemini API).",
+    stack: ["React", "TS", "MediaPipe", "Gemini API", "Web Speech"],
     live: "#",
     code: "#",
   },
   {
-    title: "Cortex Chat",
+    title: "Blood Donation Portal",
     img: proj3,
-    desc: "Multi-model AI chat with streaming, voice input and holographic HUD.",
-    stack: ["React", "Vite", "AI SDK"],
+    desc: "Responsive platform optimized for blood group search, donor registrations, and active request tracking.",
+    stack: ["React.js", "Vite", "HTML5", "CSS3"],
+    live: "#",
+    code: "#",
+  },
+  {
+    title: "Voice of Governance",
+    img: proj1,
+    desc: "Civic grievance platform allowing citizens to file complaints, track issues, and view categories.",
+    stack: ["React.js", "Vite", "Tailwind CSS"],
     live: "#",
     code: "#",
   },

@@ -17,12 +17,8 @@ export function Navbar() {
     <header className="fixed top-4 left-1/2 z-50 w-[min(96%,1200px)] -translate-x-1/2">
       <nav className="glass flex items-center justify-between rounded-full px-4 py-2.5 sm:px-6">
         <Link to="/" className="group flex items-center gap-2">
-          <span className="relative flex h-8 w-8 items-center justify-center rounded-full" style={{ background: "linear-gradient(135deg,#22d3ee,#8b5cf6)" }}>
-            <span className="absolute inset-0 animate-ping rounded-full opacity-40" style={{ background: "linear-gradient(135deg,#22d3ee,#8b5cf6)" }} />
-            <span className="relative font-display text-sm font-bold text-[#0b1020]">A</span>
-          </span>
           <span className="font-display text-lg font-semibold tracking-tight text-white">
-            Ananth<span className="text-gradient">an</span>
+            Sur<span className="text-gradient">aj</span>
           </span>
         </Link>
 
@@ -53,7 +49,7 @@ export function Navbar() {
         </ul>
 
         <a
-          href="mailto:hello@ananthan.dev"
+          href="mailto:stephensuraj004774@gmail.com"
           className="hidden rounded-full px-4 py-2 text-sm font-semibold text-[#0b1020] md:inline-flex mag-btn-cyan"
         >
           Hire Me

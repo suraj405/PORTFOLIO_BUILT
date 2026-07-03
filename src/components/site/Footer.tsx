@@ -10,7 +10,7 @@ export function Footer() {
             Let's build the <span className="text-gradient">future</span>.
           </div>
           <p className="mt-2 text-sm text-slate-400">
-            © {new Date().getFullYear()} Ananthan · Crafted with React, Three.js & GSAP.
+            © {new Date().getFullYear()} Suraj R · Crafted with React, Three.js & GSAP.
           </p>
         </div>
 
@@ -23,9 +23,9 @@ export function Footer() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <a href="https://github.com" aria-label="GitHub" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Github size={16} /></a>
-            <a href="https://linkedin.com" aria-label="LinkedIn" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Linkedin size={16} /></a>
-            <a href="mailto:hello@ananthan.dev" aria-label="Email" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Mail size={16} /></a>
+            <a href="https://github.com/suraj405" aria-label="GitHub" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Github size={16} /></a>
+            <a href="https://linkedin.com/in/suraj-r-b121332a0/" aria-label="LinkedIn" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Linkedin size={16} /></a>
+            <a href="mailto:stephensuraj004774@gmail.com" aria-label="Email" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Mail size={16} /></a>
           </div>
 
           <button

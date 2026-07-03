@@ -16,7 +16,7 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const roles = ["Software Developer", "Frontend Developer", "React Developer", "Creative Coder"];
+const roles = ["Software Developer", "Frontend Developer", "React Developer", "Blockchain Developer"];
 
 function Home() {
   return (
@@ -72,12 +72,11 @@ function Home() {
         </div>
 
         <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
-          I engineer futuristic, motion-rich interfaces where design, code and AI converge.
-          Turning ambitious ideas into pixel-perfect, performant products.
+          I build secure blockchain systems, intelligent AI applications, and responsive web experiences. Passionate about solving complex problems.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <MagneticButton as="a" href="mailto:hello@suraj.dev" variant="cyan">
+          <MagneticButton as="a" href="mailto:stephensuraj004774@gmail.com" variant="cyan">
             <Mail size={16} /> Email Me
           </MagneticButton>
           <Link to="/description">
@@ -93,8 +92,8 @@ function Home() {
         {/* Stats */}
         <div className="mt-12 grid max-w-lg grid-cols-3 gap-3">
           {[
-            { k: "3+", v: "Years" },
-            { k: "25+", v: "Projects" },
+            { k: "2", v: "Internships" },
+            { k: "4", v: "Major Projects" },
             { k: "15+", v: "Tech Stack" },
           ].map((s) => (
             <div key={s.v} className="glass rounded-2xl p-4">

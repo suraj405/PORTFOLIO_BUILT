@@ -6,9 +6,9 @@ import fullbody from "@/assets/fullbody.jpg";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Ananthan" },
-      { name: "description", content: "About Ananthan: journey, strengths, achievements and goals as a software developer." },
-      { property: "og:title", content: "About — Ananthan" },
+      { title: "About — Suraj R" },
+      { name: "description", content: "About Suraj R: journey, strengths, achievements and goals as a software developer." },
+      { property: "og:title", content: "About — Suraj R" },
       { property: "og:description", content: "The story, values and goals behind the work." },
     ],
   }),
@@ -16,10 +16,10 @@ export const Route = createFileRoute("/about")({
 });
 
 const blocks = [
-  { icon: <Compass size={16} />, title: "Journey", body: "From curious kid taking apart PCs to building AI-native interfaces used by thousands. Every stop shaped the way I write software." },
-  { icon: <Target size={16} />, title: "Career Objective", body: "To build tools that feel like magic — accessible, fast, and beautifully engineered." },
-  { icon: <Trophy size={16} />, title: "Strengths", body: "React architecture, motion design, performance optimization, product thinking, calm under scope." },
-  { icon: <Rocket size={16} />, title: "Goals", body: "Ship products that outlive frameworks. Mentor. Contribute to open source. Speak at conferences." },
+  { icon: <Compass size={16} />, title: "Journey", body: "Integrated M.Tech in Computer Science Engineering student (2023–2028). Eager to design and implement innovative solutions at the intersection of web tech, Core CS, and blockchain." },
+  { icon: <Target size={16} />, title: "Career Objective", body: "To build clean, secure, and highly functional full-stack platforms and decentralized web systems that solve real-world problems." },
+  { icon: <Trophy size={16} />, title: "Strengths", body: "React.js, Node.js, PHP, Solidity, smart contracts, OOP, DSA, database design, and responsive design." },
+  { icon: <Rocket size={16} />, title: "Goals", body: "Develop impactful decentralized technologies, build highly optimized web systems, and contribute to open-source communities." },
 ];
 
 function About() {
@@ -46,9 +46,7 @@ function About() {
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, delay: 0.1 }}
             className="mt-6 max-w-xl text-slate-300"
           >
-            I'm Ananthan — a software developer who lives at the intersection of engineering
-            precision and design taste. I build products that feel alive: performant, considered,
-            and unmistakably crafted.
+            I'm Suraj R — a software developer focused on building secure blockchain applications, intelligent AI integrations, and responsive frontend systems. I enjoy translating complex business logic and smart contracts into clean code and interactive interfaces.
           </motion.p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -73,7 +71,7 @@ function About() {
           {/* Achievements marquee */}
           <div className="mt-10 overflow-hidden">
             <div className="marquee-track flex w-max gap-6 whitespace-nowrap font-mono text-xs uppercase tracking-widest text-slate-400">
-              {[..."1× Hackathon Winner · 25+ Shipped · Open Source Contributor · Awwwards Nominee · Speaker · Mentor · ".repeat(4)]}
+              {[..."Intelina Hackathon Finalist · Code O Clock Finalist · CIT Paper Presenter · K. Ramakrishnan Eng College Presenter · ".repeat(4)]}
             </div>
           </div>
         </div>
@@ -104,7 +102,7 @@ function About() {
             ))}
 
             <div className="float-y relative h-full w-full overflow-hidden rounded-[28px] neon-violet">
-              <img src={fullbody} alt="Ananthan full body" width={520} height={693} loading="lazy" className="h-full w-full object-cover" />
+              <img src={fullbody} alt="Suraj R full body" width={520} height={693} loading="lazy" className="h-full w-full object-cover" />
               <div className="pointer-events-none absolute inset-0 overflow-hidden">
                 <div className="scan-line absolute inset-x-0 h-24" style={{ background: "linear-gradient(180deg, transparent, rgba(139,92,246,0.35), transparent)" }} />
               </div>
@@ -117,7 +115,7 @@ function About() {
               ))}
             </div>
 
-            <div className="glass absolute -left-2 top-10 rounded-xl px-3 py-1.5 font-mono text-[10px] uppercase tracking-widest" style={{ color: "#22d3ee" }}>UNIT · ANANTHAN v3</div>
+            <div className="glass absolute -left-2 top-10 rounded-xl px-3 py-1.5 font-mono text-[10px] uppercase tracking-widest" style={{ color: "#22d3ee" }}>UNIT · SURAJ R v3</div>
             <div className="glass absolute -right-2 bottom-16 rounded-xl px-3 py-1.5 font-mono text-[10px] uppercase tracking-widest" style={{ color: "#ec4899" }}>STATUS · BUILDING</div>
           </div>
         </motion.div>

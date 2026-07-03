@@ -7,9 +7,9 @@ import { MagneticButton } from "@/components/ui-fx/MagneticButton";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Ananthan" },
-      { name: "description", content: "Get in touch with Ananthan for freelance projects, roles or collaboration." },
-      { property: "og:title", content: "Contact — Ananthan" },
+      { title: "Contact — Suraj R" },
+      { name: "description", content: "Get in touch with Suraj R for full-stack, frontend, or blockchain roles." },
+      { property: "og:title", content: "Contact — Suraj R" },
       { property: "og:description", content: "Let's build something amazing together." },
     ],
   }),
@@ -80,10 +80,10 @@ function Contact() {
           >
             <h2 className="font-display text-lg font-semibold text-white">Direct channels</h2>
             <ul className="mt-4 space-y-3 text-sm text-slate-300">
-              <InfoLine icon={<Mail size={14}/>} label="hello@ananthan.dev" href="mailto:hello@ananthan.dev" />
-              <InfoLine icon={<Phone size={14}/>} label="+91 98765 43210" href="tel:+919876543210" />
-              <InfoLine icon={<Globe size={14}/>} label="ananthan.dev" href="https://ananthan.dev" />
-              <InfoLine icon={<MapPin size={14}/>} label="Chennai, India · Remote worldwide" />
+              <InfoLine icon={<Mail size={14}/>} label="stephensuraj004774@gmail.com" href="mailto:stephensuraj004774@gmail.com" />
+              <InfoLine icon={<Phone size={14}/>} label="+91-8838505775" href="tel:+918838505775" />
+              <InfoLine icon={<Globe size={14}/>} label="github.com/suraj405" href="https://github.com/suraj405" />
+              <InfoLine icon={<MapPin size={14}/>} label="Erode, Tamil Nadu, India · Remote" />
             </ul>
           </motion.div>
 
@@ -94,9 +94,9 @@ function Contact() {
             <h2 className="font-display text-lg font-semibold text-white">Find me on</h2>
             <div className="mt-4 flex flex-wrap gap-3">
               {[
-                { icon: <Github size={16}/>, label: "GitHub", href: "https://github.com" },
-                { icon: <Linkedin size={16}/>, label: "LinkedIn", href: "https://linkedin.com" },
-                { icon: <Mail size={16}/>, label: "Email", href: "mailto:hello@ananthan.dev" },
+                { icon: <Github size={16}/>, label: "GitHub", href: "https://github.com/suraj405" },
+                { icon: <Linkedin size={16}/>, label: "LinkedIn", href: "https://linkedin.com/in/suraj-r-b121332a0/" },
+                { icon: <Mail size={16}/>, label: "Email", href: "mailto:stephensuraj004774@gmail.com" },
               ].map((s) => (
                 <a
                   key={s.label}
