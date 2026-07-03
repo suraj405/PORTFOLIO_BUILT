@@ -93,7 +93,7 @@ const projects = [
     img: proj4,
     desc: "Civic grievance platform allowing citizens to file complaints, track issues, and view categories.",
     stack: ["React.js", "Vite", "Tailwind CSS"],
-    live: "#",
+    live: "https://69d8a5497d5e5069500d5ecc--dulcet-sherbet-6d9c13.netlify.app/",
     code: "#",
   },
 ];
@@ -222,18 +222,32 @@ function Description() {
               transition={{ delay: i * 0.08, duration: 0.6 }}
               className="glass group relative overflow-hidden rounded-3xl"
             >
-              <div className="relative aspect-[16/10] overflow-hidden">
-                <img
-                  src={p.img}
-                  alt={p.title}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0b1020] via-transparent" />
-                <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100" style={{ background: "linear-gradient(135deg, rgba(34,211,238,0.2), rgba(139,92,246,0.2))" }} />
-              </div>
+              <a
+                href={p.live}
+                target={p.live.startsWith("http") ? "_blank" : undefined}
+                rel={p.live.startsWith("http") ? "noopener noreferrer" : undefined}
+                className="block overflow-hidden"
+              >
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <img
+                    src={p.img}
+                    alt={p.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0b1020] via-transparent" />
+                  <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100" style={{ background: "linear-gradient(135deg, rgba(34,211,238,0.2), rgba(139,92,246,0.2))" }} />
+                </div>
+              </a>
               <div className="p-5">
-                <h3 className="font-display text-lg font-semibold text-white">{p.title}</h3>
+                <a
+                  href={p.live}
+                  target={p.live.startsWith("http") ? "_blank" : undefined}
+                  rel={p.live.startsWith("http") ? "noopener noreferrer" : undefined}
+                  className="block"
+                >
+                  <h3 className="font-display text-lg font-semibold text-white transition-colors hover:text-cyan">{p.title}</h3>
+                </a>
                 <p className="mt-2 line-clamp-2 text-sm text-slate-400">{p.desc}</p>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {p.stack.map((t) => (
