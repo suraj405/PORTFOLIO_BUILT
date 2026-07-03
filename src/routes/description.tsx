@@ -85,7 +85,7 @@ const projects = [
     img: proj3,
     desc: "Responsive platform optimized for blood group search, donor registrations, and active request tracking.",
     stack: ["React.js", "Vite", "HTML5", "CSS3"],
-    live: "#",
+    live: "https://tiny-marigold-66755c.netlify.app/",
     code: "#",
   },
   {
