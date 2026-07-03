@@ -26,7 +26,7 @@ export function Footer() {
             <a href="https://github.com/suraj405?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Github size={16} /></a>
             <a href="https://www.linkedin.com/in/suraj-r-b121332a0/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Linkedin size={16} /></a>
             <a href="https://www.instagram.com/stephensuraj_007/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="glass rounded-full p-2.5 text-white transition hover:neon-pink"><Instagram size={16} /></a>
-            <a href="mailto:stephensuraj004774@gmail.com" aria-label="Email" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Mail size={16} /></a>
+            <a href="mailto:suraj004774@gmail.com" aria-label="Email" className="glass rounded-full p-2.5 text-white transition hover:neon-cyan"><Mail size={16} /></a>
           </div>
 
           <button

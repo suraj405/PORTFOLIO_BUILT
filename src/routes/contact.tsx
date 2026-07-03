@@ -80,7 +80,7 @@ function Contact() {
           >
             <h2 className="font-display text-lg font-semibold text-white">Direct channels</h2>
             <ul className="mt-4 space-y-3 text-sm text-slate-300">
-              <InfoLine icon={<Mail size={14}/>} label="stephensuraj004774@gmail.com" href="mailto:stephensuraj004774@gmail.com" />
+              <InfoLine icon={<Mail size={14}/>} label="suraj004774@gmail.com" href="mailto:suraj004774@gmail.com" />
               <InfoLine icon={<Phone size={14}/>} label="+91-8838505775" href="tel:+918838505775" />
               <InfoLine icon={<Globe size={14}/>} label="github.com/suraj405" href="https://github.com/suraj405?tab=repositories" />
               <InfoLine icon={<MapPin size={14}/>} label="Erode, Tamil Nadu, India · Remote" />
@@ -97,7 +97,7 @@ function Contact() {
                 { icon: <Github size={16}/>, label: "GitHub", href: "https://github.com/suraj405?tab=repositories" },
                 { icon: <Linkedin size={16}/>, label: "LinkedIn", href: "https://www.linkedin.com/in/suraj-r-b121332a0/" },
                 { icon: <Instagram size={16}/>, label: "Instagram", href: "https://www.instagram.com/stephensuraj_007/" },
-                { icon: <Mail size={16}/>, label: "Email", href: "mailto:stephensuraj004774@gmail.com" },
+                { icon: <Mail size={16}/>, label: "Email", href: "mailto:suraj004774@gmail.com" },
               ].map((s) => (
                 <a
                   key={s.label}

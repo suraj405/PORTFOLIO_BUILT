@@ -76,7 +76,7 @@ function Home() {
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <MagneticButton as="a" href="mailto:stephensuraj004774@gmail.com" variant="cyan">
+          <MagneticButton as="a" href="mailto:suraj004774@gmail.com" variant="cyan">
             <Mail size={16} /> Email Me
           </MagneticButton>
           <Link to="/description">

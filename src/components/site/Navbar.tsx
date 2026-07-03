@@ -49,7 +49,7 @@ export function Navbar() {
         </ul>
 
         <a
-          href="mailto:stephensuraj004774@gmail.com"
+          href="mailto:suraj004774@gmail.com"
           className="hidden rounded-full px-4 py-2 text-sm font-semibold text-[#0b1020] md:inline-flex mag-btn-cyan"
         >
           Hire Me
